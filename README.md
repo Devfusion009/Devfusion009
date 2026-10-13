@@ -34,7 +34,7 @@
 
 I'm a **Software Engineer** focused on building production-oriented systems across the full stack — from modern interfaces and backend architectures to AI integrations, cloud infrastructure, and intelligent automation.
 
-With **4+ years of experience**, I enjoy taking complex ideas and turning them into software that is practical, maintainable, and built to scale.
+With **9+ years of experience**, I enjoy taking complex ideas and turning them into software that is practical, maintainable, and built to scale.
 
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 <!--                            TECH STACK                                  -->
