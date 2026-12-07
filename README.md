@@ -1,113 +1,63 @@
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                              HEADER                                    -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+<!--
+  Every card on this page is rendered by .github/profile/generate.mjs.
+  To change text, services, tech stack or featured projects, edit .github/profile/config.json;
+  the "Refresh profile cards" workflow re-renders everything (and runs daily for fresh stats).
+-->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6366f1&height=220&section=header&text=SUBHADIP%20SASMAL&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%20%7C%20Cloud%20%7C%20Automation&descAlignY=58&descSize=18&animation=fadeIn" width="100%" />
-
-<br/>
-
-<a href="https://www.linkedin.com/in/subhadip-sasmal/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="mailto:sasmalsubhadip80@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/Devfusion009">
-<img src="https://img.shields.io/badge/GitHub-Devfusion009-181717?style=flat-square&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Devfusion009&label=Profile%20Views&color=6366f1&style=flat-square" />
-
+  <img src="./assets/header.svg" width="100%" alt="Subhadip Sasmal: Software Engineer specialising in AI, automation, cloud and full-stack development" />
 </div>
 
----
+<p align="center">
+  <a href="mailto:sasmalsubhadip80@gmail.com?subject=Project%20inquiry"><img src="./assets/btn-work.svg" height="44" alt="Let's work together" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/subhadip-sasmal/"><img src="./assets/btn-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:sasmalsubhadip80@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Send an email" /></a>
+</p>
 
-# 👋 Hi, I'm Subhadip
+## About me
 
-### I build software that connects **AI, automation, and scalable cloud infrastructure.**
+I'm a **Software Engineer with 9+ years of experience** building production-oriented systems across the full stack, from modern interfaces and backend architectures to **AI integrations, cloud infrastructure and intelligent automation**.
 
-I'm a **Software Engineer** focused on building production-oriented systems across the full stack — from modern interfaces and backend architectures to AI integrations, cloud infrastructure, and intelligent automation.
+I take complex ideas and turn them into software that is **practical, maintainable and built to scale**.
 
-With **9+ years of experience**, I enjoy taking complex ideas and turning them into software that is practical, maintainable, and built to scale.
+<img src="./assets/about.svg" width="100%" alt="About me as a Python class: Software Engineer, 9+ years of experience, focused on AI and computer vision, automation, backend APIs and cloud infrastructure" />
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                            TECH STACK                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
+## What I build
 
-## 🛠️ Tech stack
+<img src="./assets/services.svg" width="100%" alt="Services: AI and computer vision, intelligent automation, backend and APIs, cloud and full stack" />
+
+## Tech stack
+
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, PostgreSQL, HTML, CSS, OpenCV, YOLO, Jupyter, Playwright, Git, GitHub, Linux, VS Code" />
+
+## Featured projects
+
+<!-- projects:start -->
+<div align="center">
+  <a href="https://github.com/Devfusion009/yolov8-multiple-vehicle-detection"><img src="./assets/project-yolov8-multiple-vehicle-detection.svg" width="49%" alt="YOLOv8 Multi-Vehicle Detection: Detects and counts cars, buses and trucks in video using YOLOv8." /></a>
+  <a href="https://github.com/Devfusion009/googleserp-api"><img src="./assets/project-googleserp-api.svg" width="49%" alt="Google SERP API: Google search results (SERP) API, built in Python." /></a>
+  <a href="https://github.com/Devfusion009/OCR_Extension"><img src="./assets/project-ocr-extension.svg" width="49%" alt="OCR Extension: The easy way to extract text (OCR) from any image." /></a>
+  <a href="https://github.com/Devfusion009/nestflow"><img src="./assets/project-nestflow.svg" width="49%" alt="NestFlow: Property management platform for landlords." /></a>
+</div>
+<!-- projects:end -->
+
+## GitHub analytics
+
+<img src="./assets/activity.svg" width="100%" alt="Contribution activity over the last 12 months" />
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css,fastapi,nodejs,opencv,git,github,linux,vscode&theme=dark" />
-
+  <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./assets/languages.svg" width="49%" alt="Most used languages" />
 </div>
 
-<div align="center">
+<img src="./assets/snake.svg" width="100%" alt="A snake eating my contribution graph" />
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+## Let's work together
 
-</div>
+<a href="mailto:sasmalsubhadip80@gmail.com?subject=Project%20inquiry"><img src="./assets/cta.svg" width="100%" alt="Have a project in mind? Email sasmalsubhadip80@gmail.com" /></a>
 
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                        FEATURED PROJECTS                               -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-## 🚀 Featured projects
-
-<div align="center">
-
-<a href="https://github.com/Devfusion009/yolov8-multiple-vehicle-detection">
-<img src="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=Devfusion009&repo=yolov8-multiple-vehicle-detection&theme=vue-dark&hide_border=true" />
-</a>
-<a href="https://github.com/Devfusion009/googleserp-api">
-<img src="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=Devfusion009&repo=googleserp-api&theme=vue-dark&hide_border=true" />
-</a>
-
-<a href="https://github.com/Devfusion009/OCR_Extension">
-<img src="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=Devfusion009&repo=OCR_Extension&theme=vue-dark&hide_border=true" />
-</a>
-<a href="https://github.com/Devfusion009/nestflow">
-<img src="https://github-readme-stats-rickstaa.vercel.app/api/pin/?username=Devfusion009&repo=nestflow&theme=vue-dark&hide_border=true" />
-</a>
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                          GITHUB STATS                                  -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats-rickstaa.vercel.app/api?username=Devfusion009&show_icons=true&theme=vue-dark&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats-rickstaa.vercel.app/api/top-langs/?username=Devfusion009&layout=compact&theme=vue-dark&hide_border=true" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=Devfusion009&theme=vue-dark&hide_border=true" />
-
-</div>
-
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-<!--                             FOOTER                                     -->
-<!-- ═══════════════════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:312e81,100:0f172a&height=120&section=footer" width="100%" />
-
-</div>
+<p align="center">
+  <sub>Every card on this page is rendered by <a href="./.github/workflows/profile-cards.yml">my own GitHub Actions pipeline</a> and refreshed daily, with no third-party stats services.</sub>
+</p>
