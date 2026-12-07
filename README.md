@@ -30,7 +30,7 @@ I take complex ideas and turn them into software that is **practical, maintainab
 
 ## Tech stack
 
-<img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, C++, C, JavaScript, HTML, CSS, OpenCV, YOLO, Jupyter, FastAPI, Node.js, Playwright, Git, GitHub, Linux, VS Code" />
+<img src="./assets/stack.svg" width="100%" alt="Tech stack: Python, TypeScript, JavaScript, C++, C, FastAPI, Node.js, PostgreSQL, HTML, CSS, OpenCV, YOLO, Jupyter, Playwright, Git, GitHub, Linux, VS Code" />
 
 ## Featured projects
 

@@ -20,7 +20,7 @@
       "role": "Software Engineer",
       "experience": "9+ years",
       "focus": ["AI & Computer Vision", "Automation", "Backend & APIs", "Cloud Infrastructure"],
-      "stack": ["Python", "FastAPI", "Node.js", "C++", "OpenCV", "Playwright", "JavaScript"]
+      "stack": ["Python", "TypeScript", "JavaScript", "FastAPI", "Node.js", "OpenCV", "Playwright"]
     },
     "principles": ["practical", "maintainable", "scalable"]
   },
@@ -42,28 +42,40 @@
       "title": "Backend & APIs",
       "glyph": "api",
       "text": "Fast, well-structured APIs and services, designed to stay maintainable as they scale.",
-      "tech": ["fastapi", "nodedotjs", "cplusplus"]
+      "tech": ["fastapi", "nodedotjs", "postgresql"]
     },
     {
       "title": "Cloud & Full Stack",
       "glyph": "cloud",
       "text": "From modern web interfaces to Linux-based cloud deployments, shipped end to end.",
-      "tech": ["javascript", "html5", "css", "linux"]
+      "tech": ["typescript", "javascript", "html5", "linux"]
     }
   ],
 
   "stack": [
-    { "label": "Languages", "items": ["python", "cplusplus", "c", "javascript", "html5", "css"] },
+    { "label": "Languages", "items": ["python", "typescript", "javascript", "cplusplus", "c"] },
+    { "label": "Web & Backend", "items": ["fastapi", "nodedotjs", "postgresql", "html5", "css"] },
     { "label": "AI & Vision", "items": ["opencv", "ultralytics:YOLO", "jupyter"] },
-    { "label": "Backend & Automation", "items": ["fastapi", "nodedotjs", "playwright"] },
-    { "label": "Tools & Platforms", "items": ["git", "github", "linux", "vscode"] }
+    { "label": "Automation & Tools", "items": ["playwright", "git", "github", "linux", "vscode"] }
   ],
 
   "projects": [
-    { "repo": "yolov8-multiple-vehicle-detection" },
-    { "repo": "googleserp-api" },
-    { "repo": "OCR_Extension" },
-    { "repo": "nestflow" }
+    {
+      "repo": "yolov8-multiple-vehicle-detection",
+      "title": "YOLOv8 Multi-Vehicle Detection",
+      "description": "Detects and counts cars, buses and trucks in video using YOLOv8."
+    },
+    {
+      "repo": "googleserp-api",
+      "title": "Google SERP API",
+      "description": "Google search results (SERP) API, built in Python."
+    },
+    {
+      "repo": "OCR_Extension",
+      "title": "OCR Extension",
+      "description": "The easy way to extract text (OCR) from any image."
+    },
+    { "repo": "nestflow", "title": "NestFlow" }
   ],
 
   "contact": {
