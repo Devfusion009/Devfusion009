@@ -1,0 +1,81 @@
+{
+  "github": "Devfusion009",
+  "name": "Subhadip Sasmal",
+  "role": "Software Engineer",
+  "specialties": ["AI", "Automation", "Cloud", "Full Stack"],
+  "availability": "Available for new projects",
+  "typing": [
+    "Building AI-powered products",
+    "Automating complex workflows",
+    "Designing scalable cloud systems",
+    "Shipping production-grade software"
+  ],
+  "highlights": ["9+ years experience", "AI & Computer Vision", "Automation", "Cloud & APIs"],
+
+  "about": {
+    "className": "SubhadipSasmal",
+    "baseClass": "SoftwareEngineer",
+    "docstring": "Turning complex ideas into production-ready software.",
+    "fields": {
+      "role": "Software Engineer",
+      "experience": "9+ years",
+      "focus": ["AI & Computer Vision", "Automation", "Backend & APIs", "Cloud Infrastructure"],
+      "stack": ["Python", "FastAPI", "Node.js", "C++", "OpenCV", "Playwright", "JavaScript"]
+    },
+    "principles": ["practical", "maintainable", "scalable"]
+  },
+
+  "services": [
+    {
+      "title": "AI & Computer Vision",
+      "glyph": "vision",
+      "text": "Object detection, OCR and AI integrations engineered for real-world, production workloads.",
+      "tech": ["python", "opencv", "ultralytics:YOLO", "jupyter"]
+    },
+    {
+      "title": "Intelligent Automation",
+      "glyph": "automation",
+      "text": "Browser automation, scraping and data pipelines that replace slow, repetitive manual work.",
+      "tech": ["playwright", "python", "nodedotjs"]
+    },
+    {
+      "title": "Backend & APIs",
+      "glyph": "api",
+      "text": "Fast, well-structured APIs and services, designed to stay maintainable as they scale.",
+      "tech": ["fastapi", "nodedotjs", "cplusplus"]
+    },
+    {
+      "title": "Cloud & Full Stack",
+      "glyph": "cloud",
+      "text": "From modern web interfaces to Linux-based cloud deployments, shipped end to end.",
+      "tech": ["javascript", "html5", "css", "linux"]
+    }
+  ],
+
+  "stack": [
+    { "label": "Languages", "items": ["python", "cplusplus", "c", "javascript", "html5", "css"] },
+    { "label": "AI & Vision", "items": ["opencv", "ultralytics:YOLO", "jupyter"] },
+    { "label": "Backend & Automation", "items": ["fastapi", "nodedotjs", "playwright"] },
+    { "label": "Tools & Platforms", "items": ["git", "github", "linux", "vscode"] }
+  ],
+
+  "projects": [
+    { "repo": "yolov8-multiple-vehicle-detection" },
+    { "repo": "googleserp-api" },
+    { "repo": "OCR_Extension" },
+    { "repo": "nestflow" }
+  ],
+
+  "contact": {
+    "email": "sasmalsubhadip80@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/subhadip-sasmal/"
+  },
+
+  "cta": {
+    "title": "Have a project in mind?",
+    "text": "An AI feature, an automation that saves your team hours, or a backend that needs to scale — let's build it together."
+  },
+
+  "languages": { "exclude": [], "max": 8 },
+  "stats": { "hideZero": true }
+}
