@@ -101,7 +101,7 @@ async function main() {
     }
     const file = `project-${slug(repo.name)}.svg`;
     write(file, D.projectCard(repo, p));
-    shown.push({ repo, file });
+    shown.push({ repo, file, title: p.title || repo.name, description: p.description || repo.description });
   });
 
   if (!flag('--no-readme')) updateReadme(shown);
@@ -119,8 +119,8 @@ function updateReadme(shown) {
   if (a < 0 || b < a) return;
   const rel = relative(ROOT, OUT).split('\\').join('/');
   const cards = shown
-    .map(({ repo, file }) => {
-      const alt = attr(repo.description ? `${repo.name}: ${repo.description}` : repo.name);
+    .map(({ repo, file, title, description }) => {
+      const alt = attr(description ? `${title}: ${description}` : title);
       return `  <a href="${attr(repo.url)}"><img src="./${rel}/${file}" width="49%" alt="${alt}" /></a>`;
     })
     .join('\n');

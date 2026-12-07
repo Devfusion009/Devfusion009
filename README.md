@@ -36,10 +36,10 @@ I take complex ideas and turn them into software that is **practical, maintainab
 
 <!-- projects:start -->
 <div align="center">
-  <a href="https://github.com/Devfusion009/yolov8-multiple-vehicle-detection"><img src="./assets/project-yolov8-multiple-vehicle-detection.svg" width="49%" alt="yolov8-multiple-vehicle-detection: This model is very useful to detecting cars, buses, and trucks in a video." /></a>
-  <a href="https://github.com/Devfusion009/googleserp-api"><img src="./assets/project-googleserp-api.svg" width="49%" alt="googleserp-api" /></a>
-  <a href="https://github.com/Devfusion009/OCR_Extension"><img src="./assets/project-ocr-extension.svg" width="49%" alt="OCR_Extension: The easy way to extract OCR from an image" /></a>
-  <a href="https://github.com/Devfusion009/nestflow"><img src="./assets/project-nestflow.svg" width="49%" alt="nestflow: NestFlow — property management platform for landlords" /></a>
+  <a href="https://github.com/Devfusion009/yolov8-multiple-vehicle-detection"><img src="./assets/project-yolov8-multiple-vehicle-detection.svg" width="49%" alt="YOLOv8 Multi-Vehicle Detection: Detects and counts cars, buses and trucks in video using YOLOv8." /></a>
+  <a href="https://github.com/Devfusion009/googleserp-api"><img src="./assets/project-googleserp-api.svg" width="49%" alt="Google SERP API: Google search results (SERP) API, built in Python." /></a>
+  <a href="https://github.com/Devfusion009/OCR_Extension"><img src="./assets/project-ocr-extension.svg" width="49%" alt="OCR Extension: The easy way to extract text (OCR) from any image." /></a>
+  <a href="https://github.com/Devfusion009/nestflow"><img src="./assets/project-nestflow.svg" width="49%" alt="NestFlow: Property management platform for landlords." /></a>
 </div>
 <!-- projects:end -->
 

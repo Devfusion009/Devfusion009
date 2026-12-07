@@ -75,7 +75,11 @@
       "title": "OCR Extension",
       "description": "The easy way to extract text (OCR) from any image."
     },
-    { "repo": "nestflow", "title": "NestFlow" }
+    {
+      "repo": "nestflow",
+      "title": "NestFlow",
+      "description": "Property management platform for landlords."
+    }
   ],
 
   "contact": {
