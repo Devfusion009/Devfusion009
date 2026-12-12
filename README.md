@@ -10,9 +10,9 @@
 
 <p align="center">
   <a href="mailto:sasmalsubhadip80@gmail.com?subject=Project%20inquiry"><img src="./assets/btn-work.svg" height="44" alt="Let's work together" /></a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/subhadip-sasmal/"><img src="./assets/btn-linkedin.svg" height="44" alt="Connect on LinkedIn" /></a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="mailto:sasmalsubhadip80@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="Send an email" /></a>
 </p>
 
