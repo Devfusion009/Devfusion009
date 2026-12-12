@@ -524,7 +524,7 @@ export function button({ text, glyphName, primary = false, title }) {
   const size = 14;
   const font = 'inter-600';
   const tw = measure(text, font, size);
-  const w = Math.round(tw + 22 + 18 + 12 + (primary ? 26 : 0));
+  const w = Math.round(tw + 22 + 18 + 16 + (primary ? 30 : 0));
   const doc = new Doc(w, h, { title: title || text, desc: title || text });
   doc.def(
     `<linearGradient id="bp" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${C.indigo}"/><stop offset=".6" stop-color="${C.violet}"/><stop offset="1" stop-color="#0EA5E9"/></linearGradient>` +
@@ -541,8 +541,9 @@ export function button({ text, glyphName, primary = false, title }) {
     p.push(`<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="${h / 2 - 0.5}" fill="${C.bg2}" stroke="url(#bs)"/>`);
   }
   p.push(glyph(glyphName, 20, (h - 18) / 2, 18, primary ? '#fff' : C.indigoL, 2));
-  p.push(doc.text(text, { x: 46, y: h / 2 + size * 0.36, size, font, fill: '#fff' }));
-  if (primary) p.push(glyph('arrowRight', 46 + tw + 10, (h - 16) / 2, 16, '#fff', 2.2));
+  // textLength pins the label to its measured width, so a fallback font can never push it into the arrow
+  p.push(doc.text(text, { x: 46, y: h / 2 + size * 0.36, size, font, fill: '#fff', attrs: `textLength="${r(tw)}" lengthAdjust="spacingAndGlyphs"` }));
+  if (primary) p.push(glyph('arrowRight', 46 + tw + 12, (h - 16) / 2, 16, '#fff', 2.2));
   return doc.render(p.join('\n'));
 }
 
