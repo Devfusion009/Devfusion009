@@ -55,7 +55,7 @@
   "stack": [
     { "label": "AI & Automation", "items": ["openai:LLM Integration", "n8n:n8n Workflows", "scikitlearn:Machine Learning", "zapier:Process Automation", "langchain:RAG & Chatbots"] },
     { "label": "Data & Analytics", "items": ["powerbi:Power BI", "pandas:Pandas", "numpy", "plotly:Data Visualization", "googleanalytics:Dashboards & Reporting"] },
-    { "label": "Backend", "items": ["python", "nodedotjs", "express:Express.js", "django:Django", "flask:Flask", "fastapi", "postgresql", "mongodb:MongoDB", "redis:Redis"] },
+    { "label": "Backend", "items": ["python", "php:PHP", "nodedotjs", "express:Express.js", "django:Django", "flask:Flask", "fastapi", "postgresql", "mongodb:MongoDB", "redis:Redis"] },
     { "label": "Frontend", "items": ["react:React.js", "nextdotjs:Next.js", "javascript", "flutter:Flutter"] },
     { "label": "Cloud", "items": ["amazonwebservices:AWS", "amazonec2:Amazon EC2", "amazons3:Amazon S3"] },
     { "label": "No-Code & ERP", "items": ["bubble:Bubble.io", "gohighlevel:Go High Level", "odoo:Odoo ERP"] },
