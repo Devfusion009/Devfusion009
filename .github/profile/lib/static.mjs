@@ -485,33 +485,52 @@ export function services(cfg) {
 // ---------------------------------------------------------------------------
 export function stack(cfg) {
   const W = 840;
-  const rowH = 56;
-  const padTop = 18;
-  const H = padTop * 2 + cfg.stack.length * rowH - 4;
+  const chipH = 32;
+  const lineH = 40;
+  const padV = 14;
+  const labelW = Math.max(...cfg.stack.map((g) => measure(g.label.toUpperCase(), 'inter-600', 11, 1.4)));
+  const chipX = Math.max(160, Math.round(38 + labelW + 24));
+  // lay out chips, wrapping onto extra lines inside each row
+  const rows = cfg.stack.map((g) => {
+    const lines = [[]];
+    let cx = chipX;
+    for (const item of g.items) {
+      const tech = resolveTech(item);
+      const w = chip({ text: () => '' , def() {}, id: () => '' }, tech, 0, 0, { h: chipH, size: 13, iconSize: 16, pad: 12 }).w;
+      if (cx + w > W - 22 && lines[lines.length - 1].length) {
+        lines.push([]);
+        cx = chipX;
+      }
+      lines[lines.length - 1].push(tech);
+      cx += w + 8;
+    }
+    return { g, lines, h: padV + lines.length * lineH - (lineH - chipH) + padV - 4 };
+  });
+  const H = rows.reduce((s, x) => s + x.h, 0) + 8;
   const doc = new Doc(W, H, {
     title: 'Tech stack',
     desc: cfg.stack.map((g) => `${g.label}: ${g.items.map((i) => resolveTech(i).title).join(', ')}`).join('. '),
   });
   doc.style('.row{animation:rs .6s cubic-bezier(.2,.7,.2,1) both}@keyframes rs{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}');
   const p = [panel(doc, { w: W, h: H, rx: 16, glow: C.cyan, glowAt: [1, 1], glowOpacity: 0.12 })];
-  const labelW = Math.max(...cfg.stack.map((g) => measure(g.label.toUpperCase(), 'inter-600', 11, 1.4)));
-  const chipX = Math.max(200, Math.round(38 + labelW + 30));
-  cfg.stack.forEach((g, i) => {
-    const y = padTop + i * rowH;
-    const mid = y + rowH / 2 - 2;
-    if (i > 0) p.push(`<path d="M24 ${y - 2}.5H${W - 24}" stroke="#94A3B8" stroke-opacity=".08"/>`);
+  let y = 4;
+  rows.forEach(({ g, lines, h }, i) => {
+    if (i > 0) p.push(`<path d="M24 ${y}.5H${W - 24}" stroke="#94A3B8" stroke-opacity=".08"/>`);
     p.push(`<g class="row" style="animation-delay:${r(i * 0.1)}s">`);
+    const mid = y + padV + chipH / 2;
     p.push(`<rect x="26" y="${mid - 6}" width="3" height="12" rx="1.5" fill="${[C.indigoL, C.violetL, C.cyan, C.green][i % 4]}"/>`);
     p.push(doc.text(g.label.toUpperCase(), { x: 38, y: mid + 4, size: 11, font: 'inter-600', fill: C.sub, ls: 1.4 }));
-    let cx = chipX;
-    for (const item of g.items) {
-      const tech = resolveTech(item);
-      const c = chip(doc, tech, cx, mid - 16, { h: 32, size: 13, iconSize: 16, pad: 12, fill: 'rgba(148,163,184,0.06)' });
-      if (cx + c.w > W - 22) break;
-      p.push(c.svg);
-      cx += c.w + 8;
-    }
+    lines.forEach((ln, li) => {
+      let cx = chipX;
+      const cy = y + padV + li * lineH;
+      for (const tech of ln) {
+        const c = chip(doc, tech, cx, cy, { h: chipH, size: 13, iconSize: 16, pad: 12, fill: 'rgba(148,163,184,0.06)' });
+        p.push(c.svg);
+        cx += c.w + 8;
+      }
+    });
     p.push('</g>');
+    y += h;
   });
   return doc.render(p.join('\n'));
 }
